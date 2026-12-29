@@ -1,0 +1,5 @@
+dashboard/node_modules
+dashboard/.next
+dashboard/.env
+dashboard/.env.*
+!dashboard/.env.example
